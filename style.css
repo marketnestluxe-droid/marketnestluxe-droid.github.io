@@ -24,6 +24,24 @@ p,li{font-size:.98rem}
 .btn{display:inline-block;background:var(--accent);color:#14100a;text-decoration:none;font-weight:700;padding:.6rem 1.2rem;border-radius:999px;margin-top:.5rem}
 .btn:hover{opacity:.9}
 table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.95rem}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0}
+.table-wrap table{margin:0;min-width:560px}
+a{overflow-wrap:anywhere}
+@media (max-width:640px){
+body{font-size:16px;line-height:1.8}
+header.site{padding:1.6rem .9rem 1rem}
+header.site .brand{font-size:1.55rem}
+header.site p{font-size:.9rem}
+nav.main{gap:.4rem;padding:.7rem .6rem}
+nav.main a{padding:.65rem 1rem;min-height:44px;display:inline-flex;align-items:center;font-size:.92rem}
+main{padding:1.2rem .9rem 2.4rem}
+h1{font-size:1.35rem}
+h2{font-size:1.12rem}
+.card{padding:1rem}
+.btn{padding:.7rem 1.3rem;min-height:44px;display:inline-flex;align-items:center}
+th,td{padding:.5rem .55rem;font-size:.9rem}
+.notice{font-size:.8rem;padding:.5rem .7rem}
+}
 th,td{border:1px solid var(--border);padding:.55rem .7rem;text-align:left;vertical-align:top}
 th{background:var(--surface2)}
 .formula{background:var(--surface2);border-radius:8px;padding:.7rem 1rem;font-family:ui-monospace,monospace;font-size:.95rem;overflow-x:auto}
